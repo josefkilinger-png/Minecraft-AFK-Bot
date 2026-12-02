@@ -1,5 +1,5 @@
 {
-  "serverHost": "playpepeverse.aternos.me",
+  "serverHost": "playpepeverse.aternos.me:25746",
   "serverPort": 25746,
   "botUsername": "AFK BOT",
   "botChunk": 1
